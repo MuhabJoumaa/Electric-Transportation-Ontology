@@ -1,0 +1,1598 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/muhab/ontologies/2024/2/ElectricTransportation"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/muhab/ontologies/2024/2/ElectricTransportation">
+    <Prefix name="" IRI="http://www.semanticweb.org/muhab/ontologies/2024/2/untitled-ontology-10#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class abbreviatedIRI=":BatterySwappingStations"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ChargingStations"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":CommercialArea"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":EducationalZone"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricBicycles"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricBuses"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricCars"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricChargingNetwork"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricMotorcycles"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricScooters"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricShuttles"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricTrams"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricTrucks"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricVans"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricVehicleParking"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ElectricVehicleServiceCenter"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":IndustrialZone"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":MedicalZone"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":MixedUseZone"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":OfficeZone"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":PublicTransportationHubs"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":RecreationalZone"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":ResidentialArea"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":SmartGridIntegration"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Territory"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":TrafficManagementSystem"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":TransportationHub"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#CargoCapacity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#GridIntegration"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ParkingAvailability"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#PassengerCapacity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#PassengerFlow"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#PopulationDensity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Range"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#area"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricMotorcyclesF"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricTramsB"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricVansH"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+    </Declaration>
+    <SubClassOf>
+        <Class abbreviatedIRI=":BatterySwappingStations"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ChargingStations"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":CommercialArea"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":CommercialArea"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":EducationalZone"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":EducationalZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricBicycles"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricBuses"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricBuses"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+            <Class abbreviatedIRI=":ResidentialArea"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricCars"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricChargingNetwork"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricMotorcycles"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricScooters"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricShuttles"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricTrams"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricTrucks"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricVans"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricVehicleParking"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ElectricVehicleServiceCenter"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":IndustrialZone"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":IndustrialZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":IndustrialZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ElectricVehicleParking"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Infrastructure"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":Territory"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":MedicalZone"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":MedicalZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":MixedUseZone"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":MixedUseZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":OfficeZone"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":OfficeZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":PublicTransportationHubs"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":RecreationalZone"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":RecreationalZone"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ResidentialArea"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":ResidentialArea"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":SmartGridIntegration"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Territory"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+            <Class abbreviatedIRI=":ElectricTransport"/>
+        </ObjectMinCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":TrafficManagementSystem"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":TransportationHub"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":TransportationHub"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":BatterySwappingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":TransportationHub"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":ChargingStations"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":TransportationHub"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+            <Class abbreviatedIRI=":PublicTransportationHubs"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class abbreviatedIRI=":BatterySwappingStations"/>
+        <Class abbreviatedIRI=":ChargingStations"/>
+        <Class abbreviatedIRI=":ElectricChargingNetwork"/>
+        <Class abbreviatedIRI=":ElectricVehicleParking"/>
+        <Class abbreviatedIRI=":ElectricVehicleServiceCenter"/>
+        <Class abbreviatedIRI=":PublicTransportationHubs"/>
+        <Class abbreviatedIRI=":SmartGridIntegration"/>
+        <Class abbreviatedIRI=":TrafficManagementSystem"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI=":CommercialArea"/>
+        <Class abbreviatedIRI=":EducationalZone"/>
+        <Class abbreviatedIRI=":IndustrialZone"/>
+        <Class abbreviatedIRI=":MedicalZone"/>
+        <Class abbreviatedIRI=":MixedUseZone"/>
+        <Class abbreviatedIRI=":OfficeZone"/>
+        <Class abbreviatedIRI=":RecreationalZone"/>
+        <Class abbreviatedIRI=":ResidentialArea"/>
+        <Class abbreviatedIRI=":TransportationHub"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI=":ElectricBicycles"/>
+        <Class abbreviatedIRI=":ElectricBuses"/>
+        <Class abbreviatedIRI=":ElectricCars"/>
+        <Class abbreviatedIRI=":ElectricMotorcycles"/>
+        <Class abbreviatedIRI=":ElectricScooters"/>
+        <Class abbreviatedIRI=":ElectricShuttles"/>
+        <Class abbreviatedIRI=":ElectricTrams"/>
+        <Class abbreviatedIRI=":ElectricTrucks"/>
+        <Class abbreviatedIRI=":ElectricVans"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":BatterySwappingStations"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ChargingStations"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ChargingStations"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":CommercialArea"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":EducationalZone"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricBicycles"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricBuses"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricCars"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricChargingNetwork"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricMotorcycles"/>
+        <NamedIndividual abbreviatedIRI=":ElectricMotorcyclesF"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricScooters"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricShuttles"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricTrams"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTramsB"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricTrucks"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricVans"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVansH"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricVehicleParking"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ElectricVehicleServiceCenter"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":IndustrialZone"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":MedicalZone"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":MixedUseZone"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":OfficeZone"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":PublicTransportationHubs"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":RecreationalZone"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":ResidentialArea"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":SmartGridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":TrafficManagementSystem"/>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":TransportationHub"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTramsB"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVansH"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">53.355</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":BatterySwappingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">743.4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">399.357</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ChargingStation2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">456</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2335</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":CommercialAreaP"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">2624.46</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">123</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">432</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":EducationalZoneS"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">100.1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">50.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBicyclesD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">57.33</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">1000.3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricBusesA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">178.576</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">356.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricCarsC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">20.9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">18463.6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ElectricChargingNetwork1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricMotorcyclesF"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricMotorcyclesF"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricMotorcyclesF"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">35.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">70.9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricScootersE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">6.32</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">300.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricShuttlesG"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">46.32</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTramsB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">857.24</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTramsB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">80</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTramsB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">254.24</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">1046.3664</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricTrucksI"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">75.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#CargoCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVansH"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">500.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVansH"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Range"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVansH"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">80.34</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">35.3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleParkingA"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":ElectricVehicleServiceCenterB"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4532</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">33452</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":IndustrialZoneY"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">70287.24</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":MedicalZoneT"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">6732.465</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">10032</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">100234</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":MixedUseZoneQ"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">354.88</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">264</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3564</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":OfficeZoneZ"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">10.4562</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">28489.1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":PublicTransportationHubsE"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5630</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":RecreationalZoneR"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">100234.4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">63</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4363</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":ResidentialAreaX"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">20233.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#GridIntegration"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <NamedIndividual abbreviatedIRI=":SmartGridIntegrationC"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">103.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <NamedIndividual abbreviatedIRI=":TrafficManagementSystemD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PassengerFlow"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#PopulationDensity"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">400</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#area"/>
+        <NamedIndividual abbreviatedIRI=":TransportationHubU"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">11233.96</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":hasInfrastructure"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI=":requiresTransport"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#CargoCapacity"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#GridIntegration"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#PassengerFlow"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#PopulationDensity"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#Range"/>
+        <Class abbreviatedIRI=":ElectricTransport"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <Class abbreviatedIRI=":Infrastructure"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#area"/>
+        <Class abbreviatedIRI=":Territory"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#BatterySwappingStationsAvailability"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#CargoCapacity"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ChargingNetworkCoverage"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ChargingStationsAvailability"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#GridIntegration"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ParkingAvailability"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#PassengerCapacity"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#PassengerFlow"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#PopulationDensity"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#PublicTransportHubsAvailability"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#Range"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ServiceCenterAvailability"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#TrafficManagementSystemIntegration"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#area"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+
